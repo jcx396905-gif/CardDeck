@@ -1,0 +1,8 @@
+pyserial==3.5
+comtypes>=1.4.8,<2
+Pillow==13.0.0
+uiautomation==2.0.29
+sounddevice==0.5.6
+numpy==2.5.5
+sherpa-onnx==2.0.4
+esptool==5.7.0
